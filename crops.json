@@ -1,0 +1,17 @@
+[
+  {
+    "CropName": "Tomatoes",
+    "IsNitrogenFixer": false,
+    "IsNitrogenDepleter": true
+  },
+  {
+    "CropName": "Beans",
+    "IsNitrogenFixer": true,
+    "IsNitrogenDepleter": false
+  },
+  {
+    "CropName": "Carrots",
+    "IsNitrogenFixer": false,
+    "IsNitrogenDepleter": false
+  }
+]

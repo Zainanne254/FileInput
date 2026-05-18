@@ -1,0 +1,14 @@
+C:\Users\Zainabu\Csharp_Projects\FileInput\bin\Debug\net10.0\FileInput.exe
+C:\Users\Zainabu\Csharp_Projects\FileInput\bin\Debug\net10.0\FileInput.deps.json
+C:\Users\Zainabu\Csharp_Projects\FileInput\bin\Debug\net10.0\FileInput.runtimeconfig.json
+C:\Users\Zainabu\Csharp_Projects\FileInput\bin\Debug\net10.0\FileInput.dll
+C:\Users\Zainabu\Csharp_Projects\FileInput\bin\Debug\net10.0\FileInput.pdb
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\FileInput.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\FileInput.AssemblyInfoInputs.cache
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\FileInput.AssemblyInfo.cs
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\FileInput.csproj.CoreCompileInputs.cache
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\FileInput.dll
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\refint\FileInput.dll
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\FileInput.pdb
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\FileInput.genruntimeconfig.cache
+C:\Users\Zainabu\Csharp_Projects\FileInput\obj\Debug\net10.0\ref\FileInput.dll
